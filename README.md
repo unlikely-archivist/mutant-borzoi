@@ -1,1 +1,5 @@
 # mutant-borzoi
+
+3D renders of a borzoi that gets worse when you ignore it. An iPhone widget loads these pictures.
+
+`dogs/<pose>-<stage>.png`: poses are upright, hang, bend, crawl, back and lunge. Stage 0 is mostly dog, stage 4 has two heads.
